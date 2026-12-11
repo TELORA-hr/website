@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TELORA — Sobe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="accounts" data-title-key="meta.title.rooms">
+    <div class="locale-bar">
+      <div class="wrap">
+        <span data-i18n="lang.bar" class="locale-tag">Jezik stranice</span>
+        <div class="lang-switch" role="group" data-i18n-aria="lang.aria" aria-label="Jezik">
+          <button type="button" data-lang="hr" aria-pressed="true" class="is-active">HR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <nav class="nav" id="nav">
+        <a class="brand" href="./index.html">TELORA</a>
+        <ul class="nav-links">
+          <li data-nav-section="personal">
+            <button type="button" data-mega-trigger aria-expanded="false" data-i18n="nav.floor">Kat</button>
+            <div class="mega" role="menu" data-mega="personal"></div>
+          </li>
+          <li data-nav-section="business">
+            <button type="button" data-mega-trigger aria-expanded="false" data-i18n="nav.living">Život ovdje</button>
+            <div class="mega" role="menu" data-mega="business"></div>
+          </li>
+          <li data-nav-section="plans"><a href="#plans" data-nav-link="plans" data-i18n="nav.stays">Opcije boravka</a></li>
+          <li data-nav-section="help"><a href="./help.html" data-i18n="nav.help">Pomoć</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="./help.html" data-i18n="nav.ask">Pitajte nas</a>
+          <a class="btn btn-primary" href="#start" data-i18n="nav.reserve">Prijavite interes</a>
+          <button class="menu-toggle" type="button" data-i18n-aria="nav.menu" aria-label="Izbornik" id="menu-toggle">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero compact" id="start">
+        <div class="hero-inner">
+          <h1 data-i18n="rooms.hero.title">Osamnaest soba. Jedna kuća.</h1>
+          <p data-i18n="rooms.hero.copy">
+            TELORA kreće u Zagrebu. Šest privatnih soba, dvije kupaonice, jedna kuhinja i jedan dnevni boravak na oko 150 m². Osamnaest soba na tri kata.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#accounts" data-i18n="rooms.hero.layout">Pogledajte raspored</a>
+            <a class="btn btn-ghost" href="#plans" data-i18n="rooms.hero.stays">Opcije boravka</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="accounts" data-reveal>
+        <div class="wrap">
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h2 data-i18n="rooms.f1.title">Vaša soba, vaš ključ</h2>
+              <p data-i18n="rooms.f1.body">
+                Krevet, stol, ormar, prozor. Soba koju student može zatvoriti, a roditelj zamisliti, u kući koja i dalje živi skupa.
+              </p>
+              <a class="btn btn-primary" href="#plans" data-i18n="rooms.f1.cta">Usporedite boravke</a>
+            </div>
+            <div class="visual brand-field" data-tone="ember" data-mark="off" aria-hidden="true"></div>
+          </div>
+
+          <div class="feature-row reverse" id="spend">
+            <div class="feature-copy">
+              <h2 data-i18n="rooms.f2.title">Zajednička kuhinja i boravak</h2>
+              <p data-i18n="rooms.f2.body">
+                Jedna kuhinja i jedan dnevni boravak po katu. Kuhanje nakon predavanja, učenje za stolom, cimeri bez hodnika doma.
+              </p>
+              <a class="btn btn-primary" href="./index.html#life" data-i18n="rooms.f2.cta">Prođite kat</a>
+            </div>
+            <div class="visual dark brand-field" data-tone="forest" data-mark="off" aria-hidden="true"></div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h2 data-i18n="rooms.f3.title">Kupnja i adaptacija, ne dekor za brošuru</h2>
+              <p data-i18n="rooms.f3.body">
+                Radije kupujemo i prilagođavamo postojeće zgrade uz tramvaj i fakultete. Praktičan smještaj, ne bazen na krovu.
+              </p>
+              <a class="btn btn-primary" href="./help.html" data-i18n="rooms.f3.cta">Javite se timu</a>
+            </div>
+            <div class="visual brand-field" data-tone="clay" data-mark="off" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" data-reveal>
+        <div class="wrap">
+          <div class="section-head">
+            <h2 data-i18n="rooms.stats.title">Računica za studentsku godinu</h2>
+            <p data-i18n="rooms.stats.copy">Radni brojevi za prvu zagrebačku kuću.</p>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>18</strong><span data-i18n="rooms.stats.rooms">Privatne sobe</span></div>
+            <div class="stat"><strong>3</strong><span data-i18n="rooms.stats.floors">Katova</span></div>
+            <div class="stat"><strong>11</strong><span data-i18n="rooms.stats.months">Studentskih mjeseci u bazi</span></div>
+            <div class="stat"><strong>€450</strong><span data-i18n="rooms.stats.rent">Okvirna najamnina / soba / mjesec</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="safety" data-reveal>
+        <div class="wrap">
+          <div class="feature-row">
+            <div class="feature-copy">
+              <h2 data-i18n="rooms.z1.title">Prvo Zagreb, onda širenje</h2>
+              <p data-i18n="rooms.z1.body">
+                Jedna adaptirana kuća uz tramvaj i fakultete. Tek onda lanac. Točna adresa ostaje otvorena dok ne zaključamo zgradu.
+              </p>
+              <a class="btn btn-primary" href="./help.html" data-i18n="rooms.z1.cta">Pitanja o lokaciji</a>
+            </div>
+            <div class="visual dark brand-field" data-tone="navy" data-mark="off" aria-hidden="true"></div>
+          </div>
+
+          <div class="feature-row reverse">
+            <div class="feature-copy">
+              <h2 data-i18n="rooms.z2.title">Popuna preko fakulteta</h2>
+              <p data-i18n="rooms.z2.body">
+                Dogovori s fakultetima i Erasmus kanalima. Stabilna studentska godina, bez kratkog boravka u osnovnom modelu.
+              </p>
+              <a class="btn btn-primary" href="#plans" data-i18n="rooms.z2.cta">Opcije boravka</a>
+            </div>
+            <div class="visual brand-field" data-tone="bone" aria-hidden="true"></div>
+          </div>
+
+          <div class="feature-row" id="invest">
+            <div class="feature-copy">
+              <h2 data-i18n="rooms.z3.title">Mali tim, jasna mjesta</h2>
+              <p data-i18n="rooms.z3.body">
+                Kapital, pravo, nabava i isporuka, operacije. Nekoliko ključnih ljudi. Vlasnički postotci ostaju na čekanju dok se društvo formira.
+              </p>
+              <a class="btn btn-primary" href="./help.html" data-i18n="rooms.z3.cta">Kontakt osnivača</a>
+            </div>
+            <div class="visual dark brand-field" data-tone="ember" data-mark="off" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="connectivity" data-reveal>
+        <div class="wrap">
+          <div class="section-head">
+            <h2 data-i18n="rooms.who.title">Za koga su sobe</h2>
+            <p data-i18n="rooms.who.copy">Lokalni studenti, dolasci u Zagreb i razmjene.</p>
+          </div>
+          <div class="tabs" role="tablist">
+            <button class="tab" role="tab" id="tab-local" aria-selected="true" aria-controls="panel-local" data-tab data-region="local" data-i18n="rooms.tab.local">Lokalni studenti</button>
+            <button class="tab" role="tab" id="tab-regional" aria-selected="false" aria-controls="panel-regional" data-tab data-region="regional" data-i18n="rooms.tab.new">Novi u Zagrebu</button>
+            <button class="tab" role="tab" id="tab-global" aria-selected="false" aria-controls="panel-global" data-tab data-region="global" data-i18n="rooms.tab.erasmus">Razmjena / Erasmus</button>
+          </div>
+          <div class="tab-panels">
+            <div class="grid-3" role="tabpanel" id="panel-local" aria-labelledby="tab-local">
+              <article class="tile"><h3 data-i18n="rooms.tile.year">Boravak kroz akademsku godinu</h3><p data-i18n="rooms.tile.year.body">Stabilan smještaj kroz godinu. Privatna soba na zajedničkom katu.</p></article>
+              <article class="tile"><h3 data-i18n="rooms.tile.tram">Uz tramvaj</h3><p data-i18n="rooms.tile.tram.body">Središnji Zagreb i tramvajski dijelovi grada, uključujući Novi Zagreb.</p></article>
+              <article class="tile"><h3 data-i18n="rooms.tile.house">Kuća, ne hostel</h3><p data-i18n="rooms.tile.house.body">Zajednički život i kuhinja s ljudima s kata, ne turistički promet.</p></article>
+            </div>
+            <div class="grid-3" role="tabpanel" id="panel-regional" aria-labelledby="tab-regional" hidden>
+              <article class="tile"><h3 data-i18n="rooms.tile.desk">Stol spreman na dolasku</h3><p data-i18n="rooms.tile.desk.body">Osnova privatne sobe: krevet, stol, ormar, ključ, dnevno svjetlo.</p></article>
+              <article class="tile"><h3 data-i18n="rooms.tile.meet">Upoznajte kat</h3><p data-i18n="rooms.tile.meet.body">Zajednički prostori za cimere, ne anonimni hodnici.</p></article>
+              <article class="tile"><h3 data-i18n="rooms.tile.city">Pristup gradu</h3><p data-i18n="rooms.tile.city.body">Blizu fakulteta i tramvaja, da putovanje ostane jednostavno.</p></article>
+            </div>
+            <div class="grid-3" role="tabpanel" id="panel-global" aria-labelledby="tab-global" hidden>
+              <article class="tile"><h3 data-i18n="rooms.tile.term">Jasan termin</h3><p data-i18n="rooms.tile.term.body">Boravak oko studentskih mjeseci. Prikladno za razmjenu i Erasmus.</p></article>
+              <article class="tile"><h3 data-i18n="rooms.tile.en">Podrška na engleskom</h3><p data-i18n="rooms.tile.en.body">Pomoć i uvod za međunarodne studente koji se snalaze u Zagrebu.</p></article>
+              <article class="tile" data-ultra-tile><h3 data-i18n="rooms.tile.mou">Partnerski put</h3><p data-i18n="rooms.tile.mou.body">Kanali preko fakulteta i Erasmusa. Prvo ZSEM, zatim ostali.</p></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="plans" data-reveal>
+        <div class="wrap">
+          <div class="section-head">
+            <h2 data-i18n="rooms.plans.title">Opcije boravka</h2>
+            <p data-i18n="rooms.plans.copy">Okvirni paketi za prvu kuću. Konačni uvjeti slijede nakon zaključane zgrade.</p>
+          </div>
+          <div class="plans" data-plans>
+            <button class="plan is-active" type="button" data-plan data-plan-id="standard">
+              <h3 data-i18n="rooms.plan.term">Termin</h3>
+              <div class="price" data-i18n="rooms.plan.term.price">Akademska godina</div>
+              <ul>
+                <li data-i18n="rooms.plan.term.1">Privatna soba</li>
+                <li data-i18n="rooms.plan.term.2">Zajednička kuhinja i boravak</li>
+                <li data-i18n="rooms.plan.term.3">Studentski mjeseci u bazi</li>
+              </ul>
+            </button>
+            <button class="plan" type="button" data-plan data-plan-id="plus">
+              <h3 data-i18n="rooms.plan.sem">Semestar</h3>
+              <div class="price" data-i18n="rooms.plan.sem.price">Jedan semestar</div>
+              <ul>
+                <li data-i18n="rooms.plan.sem.1">Privatna soba</li>
+                <li data-i18n="rooms.plan.sem.2">Pristup katu</li>
+                <li data-i18n="rooms.plan.sem.3">Fleksibilno useljenje</li>
+              </ul>
+            </button>
+            <button class="plan" type="button" data-plan data-plan-id="premium">
+              <h3 data-i18n="rooms.plan.ex">Razmjena</h3>
+              <div class="price" data-i18n="rooms.plan.ex.price">Erasmus termin</div>
+              <ul>
+                <li data-i18n="rooms.plan.ex.1">Namještena soba</li>
+                <li data-i18n="rooms.plan.ex.2">Pomoć pri dolasku</li>
+                <li data-i18n="rooms.plan.ex.3">Kanal preko fakulteta</li>
+              </ul>
+            </button>
+            <button class="plan" type="button" data-plan data-plan-id="metal">
+              <h3 data-i18n="rooms.plan.early">Rana prijava</h3>
+              <div class="price" data-i18n="rooms.plan.early.price">Prije otvaranja</div>
+              <ul>
+                <li data-i18n="rooms.plan.early.1">Lista interesa</li>
+                <li data-i18n="rooms.plan.early.2">Prioritet prvog kata</li>
+                <li data-i18n="rooms.plan.early.3">Prva generacija</li>
+              </ul>
+            </button>
+            <button class="plan" type="button" data-plan data-plan-id="ultra">
+              <h3 data-i18n="rooms.plan.partner">Partnerska popuna</h3>
+              <div class="price" data-i18n="rooms.plan.partner.price">Sporazum s fakultetom</div>
+              <ul>
+                <li data-i18n="rooms.plan.partner.1">Blok rezervacija</li>
+                <li data-i18n="rooms.plan.partner.2">Imenovana ustanova</li>
+                <li data-i18n="rooms.plan.partner.3">Usklađivanje operacija</li>
+              </ul>
+            </button>
+          </div>
+
+          <aside class="plan-summary" data-plan-summary data-reveal>
+            <p class="plan-summary-label" data-i18n="rooms.plan.selected">Odabrani boravak</p>
+            <h3 data-plan-name data-i18n="rooms.plan.term">Termin</h3>
+            <p class="plan-summary-price" data-plan-price data-i18n="rooms.plan.term.price">Akademska godina</p>
+            <ul data-plan-perks>
+              <li data-i18n="rooms.plan.term.1">Privatna soba</li>
+              <li data-i18n="rooms.plan.term.2">Zajednička kuhinja i boravak</li>
+              <li data-i18n="rooms.plan.term.3">Studentski mjeseci u bazi</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" data-reveal>
+        <div class="wrap">
+          <div class="cta-banner" data-plan-cta>
+            <h2 data-i18n="rooms.cta.title">Pridružite se prvoj zagrebačkoj kući</h2>
+            <p data-i18n="rooms.cta.body">
+              Prikupljamo sredstva za kupnju i adaptaciju prve TELORA kuće. Zatim dokažemo model prije širenja.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-light" href="#start" data-plan-cta-button data-i18n="rooms.cta.continue">Nastavite s Termin</a>
+              <a class="btn btn-ghost" href="./help.html" data-i18n="rooms.cta.talk">Javite se</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="./index.html">TELORA</a>
+          <p class="muted" style="margin-top: 0.8rem; max-width: 24rem" data-i18n="footer.tag">
+            Zagreb prvo. Studentski smještaj. Privatne sobe na zajedničkim katovima.
+          </p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.rooms_col">Sobe</h4>
+          <ul>
+            <li><a href="#accounts" data-i18n="footer.layout">Raspored</a></li>
+            <li><a href="#safety" data-i18n="footer.zagreb">Zagreb prvo</a></li>
+            <li><a href="#plans" data-i18n="footer.stays">Opcije boravka</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.company">Tvrtka</h4>
+          <ul>
+            <li><a href="./help.html" data-i18n="footer.about">O nama</a></li>
+            <li><a href="./help.html" data-i18n="nav.contact">Kontakt</a></li>
+            <li><a href="./index.html" data-i18n="nav.home">Početna</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.help_col">Pomoć</h4>
+          <ul>
+            <li><a href="./help.html" data-i18n="nav.faq">Pitanja</a></li>
+            <li><a href="#safety" data-i18n="rooms.z1.cta">Pitanja o lokaciji</a></li>
+            <li><a href="#start" data-i18n="nav.reserve">Prijavite interes</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap footer-note">
+        <span>© TELORA</span>
+        <span>Ink · White · Terracotta</span>
+      </div>
+    </footer>
+
+    <div class="page-switch" aria-label="Demo pages">
+      <a href="./index.html">One</a>
+      <a href="./product.html" aria-current="page">Two</a>
+      <a href="./help.html">Three</a>
+    </div>
+
+    <script src="./i18n.js"></script>
+    <script src="./relay.config.js"></script>
+    <script src="./relay.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
