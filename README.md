@@ -1,9 +1,5 @@
 # TELORA website
 
-Zagreb-first student housing site (static demo).
+Partner-built bilingual student portal prototype (HR/EN), introduced from the Claude artifact.
 
-- Home — photo + brand planes
-- Rooms — floor layout and stay options
-- Help — FAQs and contact
-
-Source of truth for the public site. Business-brain mirror: `kdfinis/telora` → `Website/`.
+Marketing site, room applications, student account, and demo admin in one page.
