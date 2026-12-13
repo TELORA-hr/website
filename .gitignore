@@ -1,0 +1,4 @@
+.DS_Store
+.vercel
+.preview/
+*.png.preview
